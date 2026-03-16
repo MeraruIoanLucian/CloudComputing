@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "name": "Laptop",
+      "price": 100,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "8a4cd797"
+    },
+    {
+      "name": "Laptop",
+      "price": 100,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "576b6636"
+    },
+    {
+      "name": "Laptop",
+      "price": 1000,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "3a4b7d8a"
+    },
+    {
+      "name": "Laptop",
+      "price": 1000,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "0a1a9cd7"
+    },
+    {
+      "name": "Laptop",
+      "price": 1000,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "b4adc4f2"
+    },
+    {
+      "name": "Laptop",
+      "price": 1000,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "8b4c909d"
+    },
+    {
+      "name": "Laptop",
+      "price": 1000,
+      "quantity": 10,
+      "category": "electronics",
+      "id": "66b09d5b"
+    }
+  ],
+  "categories": []
+}
