@@ -1,4 +1,59 @@
 {
-  "items": [],
-  "categories": []
+  "items": [
+    {
+      "name": "Golden Retriever",
+      "price": 1200,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "a1b2c3d4"
+    },
+    {
+      "name": "Siberian Husky",
+      "price": 1500,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "m3n4o5p6"
+    },
+    {
+      "name": "Dachshund",
+      "price": 800,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "9ad4041c"
+    },
+    {
+      "name": "Labrador Retriever",
+      "price": 1000,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "x7y8z9w0"
+    },
+    {
+      "name": "schnauzer",
+      "price": 22,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "dfaa2860"
+    },
+    {
+      "name": "Dalmatian",
+      "price": 2,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "d6cc8676"
+    },
+    {
+      "name": "pitbull",
+      "price": 89,
+      "quantity": 1,
+      "category": "Dogs",
+      "id": "0698b627"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Dogs",
+      "id": "cat001"
+    }
+  ]
 }
